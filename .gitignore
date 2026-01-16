@@ -1,0 +1,32 @@
+# Compilación y caché
+/build
+/compiled
+/. sui
+/.aptos
+/target
+.DS_Store
+*.swp
+*.swo
+
+# Claves privadas y configuraciones locales
+*.pem
+*.key
+.env
+.env.local
+/secrets/
+keys/
+
+# Logs y salida de CLI
+*.log
+sui_client_commands.yaml
+sui.keystore
+
+# Dependencias descargadas
+/deps
+/crates
+
+# VSCode (opcional, si usas otro editor, ajusta)
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
